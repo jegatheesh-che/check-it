@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bikers Garage Bro</title>
+    <meta name="description" content="Shop the best bike accessories and certified second-hand bikes at Bikers Garage Bro. Visit our two locations or shop online.">
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- ============================================
+         STEP 2: Global Dukaan URL — change ONE line
+         to update the store link across entire site
+         ============================================ -->
+    <script>
+        const DUKAAN_URL = "https://yourstore.dukaan.io";
+        function openDukaan() {
+            window.open(DUKAAN_URL, "_blank");
+        }
+    </script>
+</head>
+<body>
+    <!-- Full-screen Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <img src="images/hero_bike.jpg" alt="Bikers Garage Logo" class="preloader-logo">
+            <div class="loading-bar"></div>
+        </div>
+    </div>
+
+    <!-- Sticky Navbar -->
+    <!-- STEP 3: Bicycle icon removed — replaced with logo image -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="images/logo.jpg" alt="Bikers Garage Logo" class="site-logo">
+                <span>bikers garage bro</span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#accessories">Accessories</a>
+                <a href="#bikes">Bikes</a>
+                <a href="#locations">Locations</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="https://yourstore.dukaan.io" target="_blank" class="store-link">
+                    <i class="ph ph-shopping-bag"></i> Shop Online
+                </a>
+                <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Home / Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-bg">
+                <img id="hero-img" src="images/hero_bike.jpg" alt="Premium bicycle" loading="lazy">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="container hero-content">
+                <div class="hero-text" data-animate="slide-up">
+                    <div class="badge">Premium Bike Shop</div>
+                    <h1 style="color: white;">Ride with <br><span class="gradient-text">Absolute Confidence.</span></h1>
+                    <p style="color: rgb(209, 216, 223);">Equip your ride with top-tier accessories or find your perfect certified second-hand bike. Premium gear, unbeatable performance.</p>
+                    <div class="hero-buttons">
+                        <a href="#accessories" class="btn btn-primary">
+                            Explore Accessories <i class="ph ph-arrow-right"></i>
+                        </a>
+                        <a href="#bikes" class="btn btn-secondary">
+                            View Second-Hand <i class="ph ph-bicycle"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-logo-wrapper" data-animate="fade-in">
+                    <img src="images/logo.jpg" alt="Shop Logo">
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats">
+            <div class="container stats-container">
+                <div class="stat-box" data-animate="fade-in">
+                    <h3>2</h3>
+                    <p>Physical Locations</p>
+                </div>
+                <div class="stat-box" data-animate="fade-in" style="transition-delay: 0.1s">
+                    <h3>500+</h3>
+                    <p>Premium Accessories</p>
+                </div>
+                <div class="stat-box" data-animate="fade-in" style="transition-delay: 0.2s">
+                    <h3>100%</h3>
+                    <p>Certified Second-Hand</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Accessories Section -->
+        <!-- STEP 2: onclick="openDukaan()" on every card; <button> replaced with <span> -->
+        <section id="accessories" class="section-padding accessories-section">
+            <div class="container">
+                <div class="section-header" data-animate="slide-up">
+                    <h2>Best-Selling <span class="gradient-text">Accessories</span></h2>
+                    <p>Upgrade your ride with our most popular, high-performance gear.</p>
+                </div>
+                
+                <div class="grid-layout products-grid">
+                    <div class="product-card" data-animate="fade-up" onclick="openDukaan()">
+                        <div class="card-img">
+                            <img src="images/acc.png" alt="Aero Helmet X1" loading="lazy">
+                            <div class="card-action">
+                                <span class="btn-icon"><i class="ph ph-shopping-cart"></i></span>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <div class="category">Protection</div>
+                            <h3></h3>
+                            <div class="price">GPS Tracker</div>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-animate="fade-up" style="transition-delay: 0.1s" onclick="openDukaan()">
+                        <div class="card-img">
+                            <img src="images/acc (2).jpg" alt="Lumen Max LED Set" loading="lazy">
+                            <div class="card-action">
+                                <span class="btn-icon"><i class="ph ph-shopping-cart"></i></span>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <div class="category">Visibility</div>
+                            <h3></h3>
+                            <div class="price">Silancer</div>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-animate="fade-up" style="transition-delay: 0.2s" onclick="openDukaan()">
+                        <div class="card-img">
+                            <img src="images/acc(3).jpg" alt="Titan D-Lock Pro" loading="lazy">
+                            <div class="card-action">
+                                <span class="btn-icon"><i class="ph ph-shopping-cart"></i></span>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <div class="category">Security</div>
+                            <h3></h3>
+                            <div class="price">Head light</div>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-animate="fade-up" style="transition-delay: 0.3s" onclick="openDukaan()">
+                        <div class="card-img">
+                            <img src="images/acc(4).jpg" alt="Carbon Mini Pump" loading="lazy">
+                            <div class="card-action">
+                                <span class="btn-icon"><i class="ph ph-shopping-cart"></i></span>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <div class="category">Tools</div>
+                            <h3></h3>
+                            <div class="price">Body kit</div>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-animate="fade-up" style="transition-delay: 0.4s" onclick="openDukaan()">
+                        <div class="card-img">
+                            <img src="images/acc(6).png" alt="GripTech Pro Gloves" loading="lazy">
+                            <div class="card-action">
+                                <span class="btn-icon"><i class="ph ph-shopping-cart"></i></span>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <div class="category">Apparel</div>
+                            <h3></h3>
+                            <div class="price">Suspension</div>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-animate="fade-up" style="transition-delay: 0.5s" onclick="openDukaan()">
+                        <div class="card-img">
+                            <img src="images/acc(5).png" alt="Insulated Aero Bottle" loading="lazy">
+                            <div class="card-action">
+                                <span class="btn-icon"><i class="ph ph-shopping-cart"></i></span>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <div class="category">Hydration</div>
+                            <h3></h3>
+                            <div class="price">Number Plate Holder</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Second-Hand Bikes Section -->
+        <section id="bikes" class="section-padding bikes-section dark-section">
+            <div class="container">
+                <div class="section-header" data-animate="slide-up">
+                    <h2>Certified <span class="gradient-text">Second-Hand</span></h2>
+                    <p>Fully inspected, tuned, and ready to go. Premium rides for less.</p>
+                </div>
+
+                <div class="grid-layout bikes-grid">
+                    <div class="bike-card" data-animate="zoom-in">
+                        <div class="bike-img">
+                            <div class="status-tag">Freshly Tuned</div>
+                            <img src="images/bike.png" alt="Trek Emonda ALR" loading="lazy">
+                        </div>
+                        <div class="bike-details">
+                            <h3>modified splendor</h3>
+                            <div class="bike-specs">
+                                <span><i class="ph ph-gear"></i> check instagram</span>
+                                <span>for availablity</span>
+                            </div>
+                            <div class="bike-footer">
+                                <div class="price">7092293275</div>
+                                <button class="btn btn-outline-light" onclick="openDukaan()">Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bike-card" data-animate="zoom-in" style="transition-delay: 0.1s">
+                        <div class="bike-img">
+                            <img src="images/bike (2).png" alt="Specialized Rockhopper" loading="lazy">
+                        </div>
+                        <div class="bike-details">
+                            <h3>Specialized Rockhopper</h3>
+                            <div class="bike-specs">
+                                <span><i class="ph ph-gear"></i> check instagram</span>
+                                <span>for availablity</span>
+                            </div>
+                            <div class="bike-footer">
+                                <div class="price">7092293275</div>
+                                <button class="btn btn-outline-light" onclick="openDukaan()">Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bike-card" data-animate="zoom-in" style="transition-delay: 0.2s">
+                        <div class="bike-img">
+                            <div class="status-tag">Rare Find</div>
+                            <img src="images/bike (3).png" alt="Cannondale Topstone" loading="lazy">
+                        </div>
+                        <div class="bike-details">
+                            <h3>Cannondale Topstone</h3>
+                            <div class="bike-specs">
+                                <span><i class="ph ph-gear"></i> check instagram</span>
+                                <span>for availablity</span>
+                            </div>
+                            <div class="bike-footer">
+                                <div class="price">7092293275</div>
+                                <button class="btn btn-outline-light" onclick="openDukaan()">Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bike-card" data-animate="zoom-in" style="transition-delay: 0.3s">
+                        <div class="bike-img">
+                            <img src="images/bike(4).png" alt="Giant Escape 3" loading="lazy">
+                        </div>
+                        <div class="bike-details">
+                            <h3>Giant Escape 3</h3>
+                            <div class="bike-specs">
+                                <span><i class="ph ph-gear"></i> check instagram</span>
+                                <span>for availablity</span>
+                            </div>
+                            <div class="bike-footer">
+                                <div class="price">7092293275</div>
+                                <button class="btn btn-outline-light" onclick="openDukaan()">Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Locations Section -->
+        <section id="locations" class="section-padding locations-section">
+            <div class="container">
+                <div class="section-header" data-animate="slide-up">
+                    <h2>Our <span class="gradient-text">Branches</span></h2>
+                    <p>Visit us to try out our gear or test ride your next bike.</p>
+                </div>
+
+                <div class="locations-grid">
+                    <div class="location-card" data-animate="fade-up">
+                        <div class="map-container">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3946.9460283992357!2d77.61883097478373!3d8.406961898416146!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b0467003f91541f%3A0xa215466b43ebeb5a!2sBikers%20Garage%20Bro!5e0!3m2!1sen!2sin!4v1777031820402!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                            <a href="https://www.google.com/maps/place/Bikers+Garage+Bro/@8.4069619,77.618831,17z/data=!3m1!4b1!4m6!3m5!1s0x3b0467003f91541f:0xa215466b43ebeb5a!8m2!3d8.4069566!4d77.6214059!16s%2Fg%2F11whyngxt5?entry=ttu&g_ep=EgoyMDI2MDQyMS4wIKXMDSoASAFQAw%3D%3D"></a>
+                        </div>
+
+                        <div class="location-info">
+                            <h3>vallioor, tirunelveli</h3>
+                            <p><i class="ph ph-map-pin"></i> vallioor 627117</p>
+                            <p><i class="ph ph-phone"></i> +91 7092293275</p>
+                            <p><i class="ph ph-clock"></i> Mon-Sat: 10AM - 7PM</p>
+                        </div>
+                    </div>
+
+                    <div class="location-card" data-animate="fade-up" style="transition-delay: 0.2s">
+                        <div class="map-container">
+                           <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3949.4447396260293!2d77.43558367478184!3d8.157866802016807!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b04f1005f03cf19%3A0x684d32082a50fc5a!2sBikers%20garage%20bro!5e0!3m2!1sen!2sin!4v1777031980752!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                        <div class="location-info">
+                            <h3>Erulapappuram, Nagercoil</h3>
+                            <p><i class="ph ph-map-pin"></i>Tamil Nadu 629002</p>
+                            <p><i class="ph ph-phone"></i> +91 9042153142</p>
+                            <p><i class="ph ph-clock"></i> Mon-Sat: 9AM - 8PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA / Connect Section -->
+        <!-- STEP 4: Dukaan button added -->
+        <section id="contact" class="ct-section">
+            <div class="container cta-container" data-animate="zoom-in">
+                <h2>Got Questions? <br>Let's Talk.</h2>
+                <p>We're here to help you find exactly what you need. Reach out on WhatsApp or shop online.</p>
+                <div class="cta-buttons">
+                    <a href="https://wa.me/7092293275" class="btn btn-whatsapp">
+                        <i class="ph-fill ph-whatsapp-logo"></i> Chat on WhatsApp
+                    </a>
+                    <a href="https://www.instagram.com/bikers__garage__bro/?hl=en" class="btn btn-instagram">
+                        <i class="ph-fill ph-instagram-logo"></i> Follow Instagram
+                    </a>
+                    <a href="https://yourstore.dukaan.io" target="_blank" class="btn btn-dukaan">
+                        <i class="ph ph-storefront"></i> Shop on online!
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <!-- STEP 3: Bicycle icon removed from footer logo -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <img src="images/logo.jpg" alt="Bikers Garage Logo" class="site-logo">
+                    <span>bikers garage bro</span>
+                </a>
+                <p>Premium bike accessories and certified second-hand bikes built for performance and reliability.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#accessories">Shop Gear</a>
+                <a href="#bikes">Used Bikes</a>
+                <a href="#locations">Store Locator</a>
+                <a href="https://yourstore.dukaan.io" target="_blank">Dukaan Store</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p>hello@bikersgaragebro.com</p>
+                <p>+91 xxxxxxxxxx</p>
+                <!-- STEP 4: Dukaan image button -->
+                <a href="https://yourstore.dukaan.io" target="_blank" class="dukaan-btn">
+                    <img src="images/dukaan.png" alt="Shop on Dukaan">
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Bikers Garage Bro. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+<button onclick="openwhatsapp()">
+        <a href="https://wa.me/7092293275" class="floating-whatsapp" aria-label="WhatsApp Chat">
+        <i class="ph-fill ph-whatsapp-logo"></i>
+    </a>
+
+    
+    <a href="tel:+91 7092293275" class="floating-call mobile-only" aria-label="Call Us">
+        <i class="ph ph-phone-call"></i>
+    </a>
+
+    <script src="app.js">
+
+    </script>
+</body>
+</html>
